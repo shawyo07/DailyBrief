@@ -6,130 +6,120 @@
       "title": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "meta": "C++ · ★ 53,711 · 🍴 6,197 · 📈 1,171 stars today",
+      "meta": "C++ · ★ 53,824 · 🍴 6,210 · 📈 1,170 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Strata 是一个本地大模型推理引擎，主打在任何消费级硬件上一键跑起大模型，提供 Windows、Linux、macOS 安装包，兼容 Intel、AMD、Nvidia 显卡与 Apple 芯片。适合想在个人电脑上离线部署 LLM、又不愿折腾环境配置的用户。"
+      "summary": "Strata 是一个本地大模型推理引擎，目标是让消费级硬件也能跑大模型，提供 Windows / Linux / Mac 一键安装，兼容 Intel、AMD、Nvidia 与 Apple 各平台硬件。适合没有服务器集群、想在个人电脑上私有化部署模型的开发者与爱好者。"
     },
     {
       "sourceId": "github-trending",
       "title": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "excerpt": "Bitcoin Core integration/staging tree",
-      "meta": "C++ · ★ 91,672 · 🍴 39,717 · 📈 276 stars today",
+      "meta": "C++ · ★ 91,687 · 🍴 39,717 · 📈 276 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "Bitcoin Core 的集成与暂存仓库，是比特币协议的参考实现，包含完整节点、钱包、P2P 网络与共识代码。矿工、交易所、钱包服务商和协议开发者都以此为准绳，用于运行节点、验证交易与跟踪比特币底层改动。"
+      "summary": "Bitcoin Core 的集成与暂存代码库，是比特币协议的参考实现，提供全节点、钱包、JSON-RPC 接口等核心组件。节点运营者、矿池、交易所与协议开发者都依赖它同步和验证区块链数据，也是比特币改进提案落地的主要代码base。"
     },
     {
       "sourceId": "github-trending",
       "title": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "excerpt": "",
-      "meta": "Python · ★ 21,321 · 🍴 3,120 · 📈 498 stars today",
+      "meta": "Python · ★ 21,358 · 🍴 3,123 · 📈 427 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "仓库暂无公开描述，从命名看是与吴恩达相关的开源工作流或智能体项目。信息有限，具体功能、技术栈与适用场景需查阅仓库文档确认，暂不建议据此做技术选型。"
+      "summary": "该仓库暂无官方描述，仅能从名称推断为 Andrew Ng 名下的开源项目，worker 一词暗示与 AI 代理或工作任务自动化相关。具体定位、技术栈与适用场景需以仓库 README 与代码为准，此处不做推测。"
     },
     {
       "sourceId": "github-trending",
       "title": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "meta": "Python · ★ 24,742 · 🍴 2,422 · 📈 307 stars today",
+      "meta": "Python · ★ 24,756 · 🍴 2,423 · 📈 306 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向 Apple Silicon 的 LLM 推理服务器，采用连续批处理与 SSD 缓存提升吞吐、降低显存占用，并可从 macOS 菜单栏直接管理启停与配置。适合在 Mac 上自建本地大模型服务、供多请求并发的开发者。"
+      "summary": "面向 Apple Silicon 的本地 LLM 推理服务器，实现连续批处理（continuous batching）与 SSD 缓存，以提升多请求下的吞吐并降低内存压力。通过 macOS 菜单栏直接管理服务启停与配置，适合在 Mac 上自建模型推理服务的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "excerpt": "Local inference engine optimized for NVIDIA Blackwell",
-      "meta": "C++ · ★ 3,383 · 🍴 609 · 📈 304 stars today",
+      "meta": "C++ · ★ 3,404 · 🍴 615 · 📈 304 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "针对 NVIDIA Blackwell 架构 GPU 优化的本地推理引擎，围绕新一代显卡的算力与显存特性做底层调优，用于在自有硬件上低延迟地跑大模型。目标用户是希望本地部署、追求推理性能的开发者与研究者。"
+      "summary": "针对 NVIDIA Blackwell 架构优化的本地推理引擎，围绕新一代 GPU 的算力与显存特性做推理侧适配，用于在本地部署和运行大模型。适合持有 Blackwell 显卡、希望获得比通用方案更高推理效率的开发者和研究者。"
     },
     {
       "sourceId": "github-trending",
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "excerpt": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "meta": "TypeScript · ★ 32,554 · 🍴 2,792 · 📈 702 stars today",
+      "meta": "TypeScript · ★ 32,581 · 🍴 2,793 · 📈 702 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "开源的一站式密钥与访问安全平台，集中管理密钥、证书、访问权限乃至 AI Agent 的凭据，替代散落在配置文件和环境变量里的明文密钥。适合需要合规审计、团队协作管理敏感凭据的研发与运维团队。"
+      "summary": "开源的一体化密钥与访问安全平台，集中管理 secrets、证书、访问权限，并覆盖 AI Agent 的凭据分发。可自托管，适合需要替代散落的环境变量与配置文件、为团队和自动化流程建立统一密钥治理的工程团队。"
     },
     {
       "sourceId": "github-trending",
       "title": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "excerpt": "Chrome DevTools for coding agents",
-      "meta": "TypeScript · ★ 61,323 · 🍴 5,094 · 📈 405 stars today",
+      "meta": "TypeScript · ★ 61,337 · 🍴 5,093 · 📈 405 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "把 Chrome DevTools 能力封装成 MCP 服务，让编码 Agent 能直接检查页面 DOM、读控制台日志、抓网络请求和调试性能。适合在 AI 辅助前端开发流程中，让 Agent 具备真实浏览器调试能力的场景。"
-    },
-    {
-      "sourceId": "github-trending",
-      "title": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "meta": "Python · ★ 124,480 · 🍴 13,981 · 📈 736 stars today",
-      "category": "tech",
-      "source": "GitHub Trending",
-      "summary": "完全本地运行的开源语音工作台，被视作 ElevenLabs 的替代方案，支持声音克隆、音色设计、视频配音、听写、转录与有声书制作，覆盖 646 种语言。适合对隐私敏感、想自建语音生成流水线的创作者与团队。"
+      "summary": "把 Chrome DevTools 的能力通过 MCP（Model Context Protocol）协议暴露给编码 agent，让 AI 代理可以直接检查页面、读取控制台与网络请求、执行调试操作。适合构建前端自动化调试、页面排障类 AI 工具的开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "meta": "Python · ★ 7,224 · 🍴 633 · 📈 2,810 stars today",
+      "meta": "Python · ★ 7,294 · 🍴 635 · 📈 2,723 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "一个 Agent skill：把任意流程、想法或问题设计成 ICM 工作区，用文件夹结构承载 Agent 架构，也能将现有目录重构成同样结构。适合用 AI Agent 做项目编排、希望以目录组织上下文的开发者。"
+      "summary": "一个 agent skill：把任意流程、想法或问题设计成 ICM 工作区，以文件夹结构本身充当 agent 架构；也支持将已有目录重构为这种结构。适合用文件系统组织 AI 代理上下文与工作流的实践者，用于项目初始化与目录治理。"
     },
     {
       "sourceId": "github-trending",
       "title": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "excerpt": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "meta": "Python · ★ 81,641 · 🍴 7,729 · 📈 476 stars today",
+      "meta": "Python · ★ 81,660 · 🍴 7,730 · 📈 476 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "提供本地图形界面来运行和训练大语言模型与扩散模型，支持 GGUF、MLX 格式及 Qwen、DeepSeek、Gemma、FLUX 等模型。适合想在自己机器上微调或试验模型、又不熟悉命令行的开发者与爱好者。"
+      "summary": "本地运行与训练 LLM 和扩散模型的图形界面，支持 GGUF、MLX 等格式，并已适配 Qwen、DeepSeek、Gemma、FLUX 等模型。降低本地微调与推理的操作门槛，适合想在自有显卡上跑模型、做微调实验的个人开发者。"
     },
     {
       "sourceId": "github-trending",
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "excerpt": "The Open Standard for Generative UI",
-      "meta": "TypeScript · ★ 19,232 · 🍴 1,421 · 📈 1,055 stars today",
+      "meta": "TypeScript · ★ 19,291 · 🍴 1,423 · 📈 1,056 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "生成式 UI 的开放标准，旨在让模型输出的界面描述有统一规范可循，从而在不同前端与 Agent 之间互通。适合构建 AI 生成界面的产品团队与框架作者，用作协议层参考与实现基础。"
+      "summary": "面向生成式 UI 的开放标准，旨在让模型输出的界面描述在不同框架和运行时之间通用，解决 AI 生成界面的格式碎片化问题。适合构建 LLM 驱动界面、动态表单与对话式应用的开发者参考和采用。"
     },
     {
       "sourceId": "github-trending",
       "title": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "excerpt": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "meta": "TypeScript · ★ 3,563 · 🍴 7,459 · 📈 357 stars today",
+      "meta": "TypeScript · ★ 3,576 · 🍴 7,459 · 📈 357 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "可自托管的 WhatsApp CRM 模板，内置共享收件箱、联系人管理、销售管道、批量群发与无代码自动化，支持直接 fork 后改品牌、自行部署。适合做私域销售与客服、又在意数据自主权的中小团队。"
+      "summary": "可自托管的 WhatsApp CRM 模板，内置共享收件箱、联系人管理、销售管道、群发消息与无代码自动化。Fork 后即可换成自有品牌并部署，适合中小团队和个体卖家在 WhatsApp 上做客户跟进与销售管理。"
     },
     {
       "sourceId": "github-trending",
       "title": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "excerpt": "Autonomous Hacking Agent for Red Team",
-      "meta": "Python · ★ 7,767 · 🍴 1,561 · 📈 73 stars today",
+      "meta": "Python · ★ 7,810 · 🍴 1,564 · 📈 73 stars today",
       "category": "tech",
       "source": "GitHub Trending",
-      "summary": "面向红队场景的自主攻击 Agent，用于自动化渗透测试中的侦察、攻击路径编排与任务执行，减少人工重复操作。目标用户是安全研究员与红队成员，在授权范围内开展攻防演练与漏洞验证。"
+      "summary": "面向红队场景的自主黑客 agent，将渗透测试中的侦察与攻击步骤交由 AI 自动规划执行，减少人工重复操作。适合安全团队在授权范围内做攻防演练与漏洞验证，也可用于研究自动化攻击链的可行性。"
     },
     {
       "sourceId": "v2ex-hot",
@@ -286,15 +276,6 @@
     },
     {
       "sourceId": "v2ex-hot",
-      "title": "想知道 google 5x ultra 和 chatgpt 5X 用量相差多少",
-      "url": "https://www.v2ex.com/t/1262421",
-      "excerpt": "8 回复 · 程序员 节点",
-      "publishedAt": "2026-12-05T09:54:32.000Z",
-      "category": "tech",
-      "source": "V2EX"
-    },
-    {
-      "sourceId": "v2ex-hot",
       "title": "[开源] CNEquity：自托管 A 股 Parquet 数据湖（日更 / PIT / 防幸存者偏差 / MCP）",
       "url": "https://www.v2ex.com/t/1241944",
       "excerpt": "8 回复 · Python 节点",
@@ -357,6 +338,15 @@
       "source": "V2EX"
     },
     {
+      "sourceId": "v2ex-hot",
+      "title": "做了个简单明了实用的日程管理工具，可本地可远程同步 caldav，支持苹果、统信、Windows",
+      "url": "https://www.v2ex.com/t/1258699",
+      "excerpt": "4 回复 · Linux 节点",
+      "publishedAt": "2026-11-21T02:18:54.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
       "sourceId": "openai-news",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -364,7 +354,7 @@
       "publishedAt": "2026-12-05T09:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 与 Anthropic 发布联合声明，指出线上使用的部分加密算法存在弱点，并支持加快采用美国 NIST 的后量子密码标准，称该标准本身不受上述问题影响。"
+      "summary": "OpenAI 与 Anthropic 发表联合声明，指出当前部分在线加密技术存在弱点，并支持加快采用 NIST 后量子密码标准，称该标准不受上述问题影响。"
     },
     {
       "sourceId": "openai-news",
@@ -374,7 +364,7 @@
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 宣布向加州符合条件的州级与地方机构开放 ChatGPT Enterprise：免收每用户月度平台费，用量费用五折，机构可申请报价。"
+      "summary": "OpenAI 扩大对加州公共服务部门的 AI 开放：符合条件的州与地方机构可获 ChatGPT Enterprise，免收每用户月度平台费，用量费用五折。"
     },
     {
       "sourceId": "openai-news",
@@ -384,7 +374,7 @@
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 客户案例称，Sierra 使用 Codex 构建并扩展内部 AI 平台，帮助员工查找信息、准备会议与提交代码，将原本约 3 个月的工作量在 2 天内完成。"
+      "summary": "OpenAI 客户案例：Sierra 借助 Codex 构建并扩展内部 AI 平台，用于员工答疑、会议准备与代码交付，称两天内完成原本约三个月的工作量。"
     },
     {
       "sourceId": "openai-news",
@@ -403,7 +393,7 @@
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "category": "tech",
       "source": "OpenAI News",
-      "summary": "OpenAI 客户案例介绍 Intuit 与 OpenAI 合作构建 NightFalcon，将 Intuit 的业务上下文与 OpenAI 的网络安全能力结合，用于自动化调查并指导修复复杂工作流中的安全问题。"
+      "summary": "OpenAI 客户案例：Intuit 与 OpenAI 合作构建 NightFalcon，结合 Intuit 的业务上下文与 OpenAI 的网络安全能力，自动开展调查并指导修复。"
     },
     {
       "sourceId": "openai-news",
@@ -631,276 +621,6 @@
       "source": "OpenAI News"
     },
     {
-      "sourceId": "deepmind-blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "excerpt": "",
-      "publishedAt": "2026-12-01T17:01:46.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "publishedAt": "2026-12-01T16:58:29.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "publishedAt": "2026-11-24T13:07:53.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "publishedAt": "2026-11-23T16:59:40.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T21:35:43.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T21:35:43.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4 is now available",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-18T18:13:42.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "excerpt": "",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "excerpt": "",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "excerpt": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "excerpt": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "excerpt": "",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "excerpt": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Speeding up planning decisions with AI",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-      "excerpt": "Google DeepMind and UK government work together to reduce planning assessment times",
-      "publishedAt": "2026-10-30T14:18:30.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "excerpt": "",
-      "publishedAt": "2026-10-28T17:00:58.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Genie 4: A new generation of world simulation",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "excerpt": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "publishedAt": "2026-10-27T16:01:38.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "excerpt": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "publishedAt": "2026-10-22T14:30:24.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-      "excerpt": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-      "publishedAt": "2026-10-15T16:08:03.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "excerpt": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
-      "publishedAt": "2026-10-14T02:00:14.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Developing Gemini 4 Argon responsibly and safely",
-      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T19:43:07.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon for Robotics",
-      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T16:01:58.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "excerpt": "",
-      "publishedAt": "2026-10-13T16:01:52.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "excerpt": "",
-      "publishedAt": "2026-10-06T19:57:04.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "excerpt": "",
-      "publishedAt": "2026-09-30T20:01:45.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing SynthID Bio",
-      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-      "excerpt": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "publishedAt": "2026-09-30T15:03:07.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Introducing Gemini 3.8 Live with Live Avatar",
-      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "excerpt": "",
-      "publishedAt": "2026-09-24T16:20:39.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Advancing Private AI Compute with secure, server-side memory",
-      "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-      "excerpt": "Introducing private, server-side memory to Private AI Compute for personal AI.",
-      "publishedAt": "2026-09-23T16:00:57.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
-      "sourceId": "deepmind-blog",
-      "title": "Gemini 3.8 text-to-speech says hello",
-      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "excerpt": "",
-      "publishedAt": "2026-09-23T15:25:14.000Z",
-      "category": "tech",
-      "source": "DeepMind Blog"
-    },
-    {
       "sourceId": "huggingface-blog",
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -908,7 +628,7 @@
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Multiverse Computing 在 Hugging Face 发布 Ash 模型，定位为面向边缘设备的紧凑型物理 AI（机器人）模型。原文摘要缺失，未披露参数规模与评测数据。"
+      "summary": "Multiverse Computing 在 Hugging Face 发布 Ash 模型，定位为面向边缘设备部署的紧凑型物理 AI（Physical AI）模型。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -918,7 +638,7 @@
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Hugging Face 博客发布 Qwen 4，主打在端侧设备上提供前沿水平的智能能力。原文摘要缺失，未披露模型参数规模、评测成绩与开放许可细节。"
+      "summary": "Hugging Face 博客发布 Qwen 4，主打在端侧设备上提供前沿水平的模型能力。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -928,7 +648,7 @@
       "publishedAt": "2026-12-03T15:55:32.000Z",
       "category": "tech",
       "source": "Hugging Face Blog",
-      "summary": "Allen AI 在 Hugging Face 发布开源视觉语言模型 Molmo 3，重点引入 3D 场景理解与空间定位（grounding）能力。原文摘要缺失，未给出具体评测数据。"
+      "summary": "Allen AI 在 Hugging Face 发布 Molmo 3，为开源视觉语言模型引入三维空间理解与定位（grounding）能力。"
     },
     {
       "sourceId": "huggingface-blog",
@@ -1181,7 +901,7 @@
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "tech",
       "source": "TLDR AI",
-      "summary": "TLDR AI 于 2026 年 12 月 4 日汇总：Qwen 4 发布、Cognition 估值达 780 亿美元、Anthropic 采用「蜜罐令牌」（honeytokens）等当日 AI 要闻。"
+      "summary": "TLDR AI 2026 年 12 月 4 日简报要点：Qwen 4 发布、Cognition 估值达 780 亿美元、Anthropic 使用「蜜罐令牌」（honeytokens）相关动向。"
     },
     {
       "sourceId": "tldr-ai",
@@ -1632,7 +1352,7 @@
       "publishedAt": "2026-12-06T21:52:58.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 刊文主张以系统思维的方法推进 AI 工程，讨论为何需要将「AI 系统工程」作为独立视角来看待模型、数据与基础设施的组合。原文摘要信息有限，未涉及具体数据。"
+      "summary": "Latent Space 刊文提出「AI 系统工程」命题，主张以系统思维方法推进 AI 工程实践，而非仅聚焦模型本身。"
     },
     {
       "sourceId": "latent-space",
@@ -1642,7 +1362,7 @@
       "publishedAt": "2026-12-06T05:37:01.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 与 alphaXiv 团队合作推出 NeurIPS 2026 百篇论文预览，回顾过去一年在递归智能体、自蒸馏与更快推理等方向的研究进展，并讨论如何更方便地复现和试用论文。"
+      "summary": "Latent Space 与 alphaXiv 团队合作，梳理 2026 年度百篇重点论文，主题集中于递归智能体、自蒸馏与更快的推理技术，作为 NeurIPS 2026 的前瞻阅读清单。"
     },
     {
       "sourceId": "latent-space",
@@ -1652,7 +1372,7 @@
       "publishedAt": "2026-12-05T02:53:58.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 的 AINews 于 2026 年 12 月 4 日刊出，称 Anthropic 与 OpenAI、MAI 一同公开其预训练曲线。原文摘要信息有限，未披露具体规模或数据。"
+      "summary": "AINews 2026 年 12 月 4 日刊：Anthropic 与 OpenAI、MAI 一同公布其预训练曲线（pretraining curve）相关进展。"
     },
     {
       "sourceId": "latent-space",
@@ -1662,7 +1382,7 @@
       "publishedAt": "2026-12-04T19:48:56.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 对话 Eddie Siegel 与 Hugh Wimberly，剖析 Anthropic 规模 15 亿美元的 AI 服务布局及 Ode 的做法：在代码成本下降的背景下如何挑选项目、维持小团队规模以及为服务定价。"
+      "summary": "Latent Space 对话 Ode 的 Eddie Siegel 与 Hugh Wimberly，讨论 Anthropic 规模 15 亿美元的 AI 服务押注：代码成本下降后的应对、项目筛选逻辑、小团队运作与定价方式。"
     },
     {
       "sourceId": "latent-space",
@@ -1672,7 +1392,7 @@
       "publishedAt": "2026-12-04T18:24:42.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 再次访谈 Artificial Analysis 联合创始人，回顾这个始于悉尼的副业项目如何成为工程师常用的模型榜单，并介绍 v5 版本的重建思路与评测方式调整。"
+      "summary": "Latent Space 再访 Artificial Analysis 联合创始人，回顾这个起源于悉尼的副业项目如何成为新模型发布时被工程师频繁查阅的排行榜，并介绍 v5 版本的重建思路。"
     },
     {
       "sourceId": "latent-space",
@@ -1682,7 +1402,7 @@
       "publishedAt": "2026-12-04T04:47:10.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 的 AINews 于 2026 年 12 月 3 日报道，Devin 母公司 Cognition 估值达 780 亿美元，推理服务商 Baseten 估值 300 亿美元，两家合计融资超过 60 亿美元。"
+      "summary": "AINews 2026 年 12 月 3 日刊：Devin 开发商 Cognition 估值达 780 亿美元，推理服务商 Baseten 估值 300 亿美元，相关融资合计超过 60 亿美元。"
     },
     {
       "sourceId": "latent-space",
@@ -1692,7 +1412,7 @@
       "publishedAt": "2026-12-04T04:16:07.000Z",
       "category": "tech",
       "source": "Latent Space",
-      "summary": "Latent Space 对话 SpaceXSI 的 Lauren Tan 与 Matt Palmer，深入讨论 Grok Bot 1.0。Palmer 提到他加入 Cursor 后的入职挑战，以及让早期 Grok Bot 接入团队知识库的尝试。"
+      "summary": "Latent Space 对话 SpaceXSI 的 Lauren Tan 与 Matt Palmer，深入介绍 Grok Bot 1.0；Matt Palmer 曾将早期 Grok Bot 接入团队知识库进行测试。"
     },
     {
       "sourceId": "latent-space",
@@ -1903,13 +1623,32 @@
     },
     {
       "sourceId": "bloomberg-markets",
-      "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
-      "excerpt": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
-      "publishedAt": "2026-12-06T23:07:48.000Z",
+      "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "excerpt": "Gold rose for a fourth day as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year.",
+      "publishedAt": "2026-12-06T23:32:20.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "泰国明年年初将实施税收调整，电动车购置税上调预期推动消费者提前购车。消费者希望在价格上调前升级或置换燃油车，带动泰国电动车销量短期上升。"
+      "summary": "金价连续第四个交易日上涨。投资者正评估美联储在年内最后一次议息会议前对加息的意愿，以判断黄金后续走势。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Asian Shares Rise With US Futures, Bitcoin Steady: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "excerpt": "Asian shares and US equity-index futures edged higher as stocks sought to stabilize following Friday’s selloff fueled by renewed concerns about the artificial intelligence trade.",
+      "publishedAt": "2026-12-06T22:12:43.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "亚洲股市与美国股指期货小幅走高，试图在周五因人工智能交易担忧引发的抛售后企稳，比特币走势平稳。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "excerpt": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+      "publishedAt": "2026-12-06T19:53:07.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1919,7 +1658,37 @@
       "publishedAt": "2026-12-06T23:03:02.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "国际油价在连续两日下跌后企稳，中东冲突持续，引发市场对局势升级、进而扰乱供应的担忧。投资者密切关注地缘风险对原油供给的影响。"
+      "summary": "油价在连续两天下跌后企稳。中东冲突持续，市场担忧局势升级可能扰乱原油供应，为油价提供支撑。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+      "excerpt": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
+      "publishedAt": "2026-12-06T22:46:08.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "华平投资决定不再推进对 Ingenia Communities Group 的收购要约，后者股价一度下跌13%，公司前景不确定性上升；Avid 的竞购仍在进行。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Monex Group CEO on Opportunities in Crypto, AI",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
+      "excerpt": "Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
+      "publishedAt": "2026-12-06T23:41:11.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "Monex Group 首席执行官清明由子表示，公司正运用 AI 驱动交易工具并将 AI 融入券商服务，同时在数字资产领域寻求增长机会。她在彭博投资东京论坛期间接受彭博采访。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+      "excerpt": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
+      "publishedAt": "2026-12-06T23:07:48.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "泰国将于明年初上调电动车相关税率，消费者赶在涨价前换购或置换燃油车，推动当地电动车销量短期激增。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1929,7 +1698,7 @@
       "publishedAt": "2026-12-06T23:02:29.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "对冲基金一年来首次转为看空澳元。市场对人工智能相关交易的担忧升温，加上对降息的预期，可能进一步加深澳元跌势。"
+      "summary": "对冲基金一年来首次转为看空澳元。对人工智能交易的担忧叠加降息预期，可能加剧澳元跌势。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1939,7 +1708,17 @@
       "publishedAt": "2026-12-06T23:00:00.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "美国主要证券交易所将改为每周五天、每天23小时交易，新的交易时段于亚洲时间周一上午开盘，届时亚洲各市场正全面运行。"
+      "summary": "美国主要证券交易所将改为每周五天、每天23小时交易，亚洲时段周一早上即开盘，届时亚洲各市场正值交易高峰。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+      "excerpt": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say.",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "策略师称，马来西亚林吉特可能跌破一年低点并继续走弱，美国关税威胁、芯片出口限制收紧及美联储加息预期均打压市场情绪。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1949,27 +1728,7 @@
       "publishedAt": "2026-12-06T23:00:00.000Z",
       "category": "finance",
       "source": "Bloomberg Markets",
-      "summary": "离岸人民币交易员加大对冲力度，防范人民币兑美元回落风险。这反映市场对美国加息的预期升温，以及中国为放缓人民币升值所作的努力。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
-      "excerpt": "Ingenia Communities Group said Warburg Pincus decided not to progress its earlier takeover bid, leaving a A$2.3 billion ($1.5 billion) offer from AVID Property Group Holdings on the table.",
-      "publishedAt": "2026-12-06T22:46:08.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "澳大利亚Ingenia Communities集团表示，华平投资决定不再推进此前的收购要约，目前仅剩AVID Property Group提出的23亿澳元（约15亿美元）收购报价。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "excerpt": "Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.",
-      "publishedAt": "2026-12-06T22:12:43.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "受美股下跌拖累，亚洲股市周一或低开。疲弱的就业数据以及对人工智能交易的担忧重燃，削弱了市场对年末行情的期待。"
+      "summary": "离岸人民币交易员加大对冲力度，防范人民币兑美元回落风险，反映市场对美国加息预期升温及中国放缓人民币升值的举措。"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -1978,18 +1737,7 @@
       "excerpt": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
       "publishedAt": "2026-12-06T19:26:14.000Z",
       "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "斯洛文尼亚全民公投否决了一项允许较富裕公民少缴税收和社会保险的提案，这对总理亚内兹·扬沙的核心议程构成打击。"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-      "excerpt": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
-      "publishedAt": "2026-12-06T19:53:07.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets",
-      "summary": "债券投资者对进入新一年后美国利率走向的分歧为2023年以来最大，反映市场对美联储能否在不拖累经济的情况下压低通胀的疑虑加深。"
+      "source": "Bloomberg Markets"
     },
     {
       "sourceId": "bloomberg-markets",
@@ -2060,33 +1808,6 @@
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
       "excerpt": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must maintain its strategic deterrent while investing in the military capabilities needed to respond to sim",
       "publishedAt": "2026-12-06T14:29:37.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-      "excerpt": "MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interest rates despite weaker November employment data, with at least one additional increase possible in 2",
-      "publishedAt": "2026-12-06T14:23:08.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "Navy Chief Says China Is Watching US Iran Operations",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-      "excerpt": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely watching US military operations around Iran as the Navy works to rebuild its flee",
-      "publishedAt": "2026-12-06T14:11:56.000Z",
-      "category": "finance",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "sourceId": "bloomberg-markets",
-      "title": "CIA Says It Flagged Nvidia Security Concerns",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-      "excerpt": "Wall Street Journal national security reporter Vera Bergengruen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA Director John Ratcliffe’s acknowledgment that intelligence agencies flagged national security concerns involving Nvidia CEO Jensen Huang and a Chine",
-      "publishedAt": "2026-12-06T14:00:50.000Z",
       "category": "finance",
       "source": "Bloomberg Markets"
     },
@@ -2277,8 +1998,7 @@
       "excerpt": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
       "publishedAt": "2026-12-06T20:41:00.000Z",
       "category": "finance",
-      "source": "Financial Times",
-      "summary": "英国《金融时报》梳理曼城俱乐部裁决案的六大要点：文件显示，俱乐部多名高管知晓「变相注资」安排，而审计机构对此并不知情。"
+      "source": "Financial Times"
     },
     {
       "sourceId": "ft-companies",
@@ -2329,7 +2049,7 @@
       "sourceId": "ft-companies",
       "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
       "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-      "excerpt": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
+      "excerpt": "Australian and two South Africans among fatalities at project part-owned by Canada’s Barrick",
       "publishedAt": "2026-12-06T08:03:46.000Z",
       "category": "finance",
       "source": "Financial Times"
@@ -2498,6 +2218,26 @@
     },
     {
       "sourceId": "bbc-business",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "publishedAt": "2026-12-07T00:05:38.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "summary": "受中东冲突推动，航空燃油成本持续大幅上涨，廉价航空公司承压明显。报道探讨是否会有更多低成本航司破产、机票价格是否随之上涨。"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "publishedAt": "2026-12-07T00:05:33.000Z",
+      "category": "finance",
+      "source": "BBC Business",
+      "summary": "BBC 邀请三位专家分享十二月省钱方法，包括避免冲动消费、坚持预算规划等，强调控制开支并不等于放弃享受生活。"
+    },
+    {
+      "sourceId": "bbc-business",
       "title": "Business secretary warns against laws to slow AI development",
       "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
@@ -2512,8 +2252,7 @@
       "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
       "publishedAt": "2026-12-06T18:46:09.000Z",
       "category": "finance",
-      "source": "BBC Business",
-      "summary": "BBC体育梳理独立委员会就曼城财务违规作出的958页裁决书要点，涉及事件背后的关键人物与具体细节。"
+      "source": "BBC Business"
     },
     {
       "sourceId": "bbc-business",
@@ -2544,19 +2283,19 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "publishedAt": "2026-12-04T13:26:00.000Z",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "publishedAt": "2026-12-05T01:32:28.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
     {
       "sourceId": "bbc-business",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "publishedAt": "2026-12-05T01:32:28.000Z",
+      "title": "Wall Street to launch all-night share trading",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "publishedAt": "2026-12-04T13:26:00.000Z",
       "category": "finance",
       "source": "BBC Business"
     },
@@ -2724,24 +2463,6 @@
     },
     {
       "sourceId": "bbc-business",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "publishedAt": "2026-12-03T14:55:41.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "publishedAt": "2026-12-03T00:01:33.000Z",
-      "category": "finance",
-      "source": "BBC Business"
-    },
-    {
-      "sourceId": "bbc-business",
       "title": "Why people see totally different social media comments",
       "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
@@ -2774,8 +2495,7 @@
       "excerpt": "Soaring earnings are confounding the usual gauges",
       "publishedAt": "2026-12-06T18:19:02.000Z",
       "category": "finance",
-      "source": "The Economist Finance",
-      "summary": "《经济学人》指出，企业盈利飙升令常用估值指标失灵，股市已变得难以估值，传统衡量标准无法解释当前定价。"
+      "source": "The Economist Finance"
     },
     {
       "sourceId": "economist-finance",
@@ -3040,10 +2760,20 @@
     },
     {
       "sourceId": "bbc-world",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "publishedAt": "2026-12-06T10:51:18.000Z",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "publishedAt": "2026-12-06T22:43:46.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "艾森科特表示已准备好组建以色列政府，这一表态使他在迈向少数派政府的道路上离取代内塔尼亚胡更近一步。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "publishedAt": "2026-12-06T13:04:25.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3143,6 +2873,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "publishedAt": "2026-12-06T03:21:21.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "publishedAt": "2026-12-06T10:51:18.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3262,7 +3001,7 @@
       "publishedAt": "2026-12-06T22:51:59.000Z",
       "category": "politics",
       "source": "BBC World",
-      "summary": "以色列政治家艾森科特告知总统赫尔佐格他已准备好组建政府，BBC记者唐尼森解析新政府正式成立前仍需跨过的障碍。"
+      "summary": "艾森科特告知以色列总统赫尔佐格，他已准备好组建政府。BBC记者解析新以色列政府成立前仍存在哪些障碍。"
     },
     {
       "sourceId": "bbc-world",
@@ -3270,16 +3009,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
       "publishedAt": "2026-12-06T21:27:27.000Z",
-      "category": "politics",
-      "source": "BBC World",
-      "summary": "美国南部多州遭遇龙卷风袭击，德克萨斯、阿肯色、路易斯安那和密西西比州均报告多起龙卷风，现场视频显示破坏严重。"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "publishedAt": "2026-12-06T13:04:25.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3298,15 +3027,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
       "publishedAt": "2026-12-05T22:59:01.000Z",
-      "category": "politics",
-      "source": "BBC World"
-    },
-    {
-      "sourceId": "bbc-world",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "publishedAt": "2026-12-06T01:04:36.000Z",
       "category": "politics",
       "source": "BBC World"
     },
@@ -3447,22 +3167,23 @@
     },
     {
       "sourceId": "guardian-world",
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
+      "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "excerpt": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email, free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from ",
-      "publishedAt": "2026-12-06T22:03:52.000Z",
+      "excerpt": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email, free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after",
+      "publishedAt": "2026-12-06T23:53:31.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "澳大利亚新南威尔士州卫生部门正协助一名可能感染埃博拉的人士进行隔离，这或为该国首例；该旅客从刚果（金）返程航班上无症状，当时不具传染性。"
+      "summary": "澳大利亚新南威尔士州一名男子疑似感染埃博拉，将被送往生物隔离设施接受检测。当局称他从刚果（金）乘机返回时无症状，当时不具传染性。"
     },
     {
       "sourceId": "guardian-world",
       "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "excerpt": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email, free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terro",
-      "publishedAt": "2026-12-06T20:33:49.000Z",
+      "publishedAt": "2026-12-06T23:44:08.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "悉尼邦迪海滩举行恐袭一周年纪念活动，数千人到场悼念去年光明节庆祝活动中遇难的人，总理阿尔巴尼斯向人群表示「你们并不孤单」。"
     },
     {
       "sourceId": "guardian-world",
@@ -3498,8 +3219,7 @@
       "excerpt": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour ",
       "publishedAt": "2026-12-06T22:00:06.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "英国工党欧盟关系大臣将表示，保守党领袖巴德诺赫退出《欧洲人权公约》的计划可能破坏《贝尔法斯特协议》，危及英欧关系，议会将就欧盟协议表决。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -3544,17 +3264,18 @@
       "excerpt": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social medi",
       "publishedAt": "2026-12-06T23:12:36.000Z",
       "category": "politics",
-      "source": "The Guardian"
+      "source": "The Guardian",
+      "summary": "美国中央司令部表示，一架F-16战斗机上周在霍尔木兹海峡附近因另一架美军飞机「目标识别错误」而被击落坠毁。"
     },
     {
       "sourceId": "guardian-world",
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
       "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
       "excerpt": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot took the next step t",
       "publishedAt": "2026-12-06T23:04:10.000Z",
       "category": "politics",
       "source": "The Guardian",
-      "summary": "以色列反对派领导人艾森科特宣布已组建新政府，经数周谈判取得突破，有望结束内塔尼亚胡的总理任期。美国亲以色列游说团体AIPAC就此发表声明。"
+      "summary": "以色列的艾森科特宣布组建新政府，以取代内塔尼亚胡；经过数周谈判取得突破，为内塔尼亚胡的总理任期结束铺路，美国亲以色列游说团体AIPAC就此发表声明。"
     },
     {
       "sourceId": "guardian-world",
@@ -3563,8 +3284,7 @@
       "excerpt": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December. Sign u",
       "publishedAt": "2026-12-06T22:00:09.000Z",
       "category": "politics",
-      "source": "The Guardian",
-      "summary": "《卫报》制作的加沙纪录片《NAZA》收录24名参与监控与远程打击巴勒斯坦平民的以色列官员证词，将于12月7日在《卫报》网站免费放映。"
+      "source": "The Guardian"
     },
     {
       "sourceId": "guardian-world",
@@ -3579,20 +3299,30 @@
       "sourceId": "guardian-world",
       "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
       "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-      "excerpt": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his p",
+      "excerpt": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone",
       "publishedAt": "2026-12-06T19:34:09.000Z",
       "category": "politics",
       "source": "The Guardian"
     },
     {
       "sourceId": "nyt-world",
-      "title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-      "excerpt": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
-      "publishedAt": "2026-12-06T23:06:50.000Z",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "excerpt": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "publishedAt": "2026-12-06T23:34:57.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "以色列中右翼反对派领导人甘迪·艾森科特经数周谈判后告知总统赫尔佐格，他已准备好组建新政府并提交议会表决；若成功，他将取代内塔尼亚胡出任总理。"
+      "summary": "以色列反对派领导人甘迪·艾森科特表示已准备好组建新政府，若能在议会投票前维持脆弱的执政联盟，他可能在数日内取代总理内塔尼亚胡。"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "excerpt": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "publishedAt": "2026-12-06T23:09:18.000Z",
+      "category": "politics",
+      "source": "NYT World",
+      "summary": "乌克兰中将米哈伊洛·德拉帕蒂在就任后首次记者会上表示，前线已趋于稳定，与俄罗斯谈判「完全没有理由」。"
     },
     {
       "sourceId": "nyt-world",
@@ -3602,7 +3332,7 @@
       "publishedAt": "2026-12-06T23:01:32.000Z",
       "category": "politics",
       "source": "NYT World",
-      "summary": "也门胡塞武装周日袭击沙特首都利雅得一座摩天大楼，当局称无人受伤；这是过去一个月内该武装第五次击中利雅得的办公楼。"
+      "summary": "也门胡塞武装周日袭击沙特首都利雅得一座摩天大楼，当局称无人受伤；这是一个多月来第五次针对利雅得办公大楼并造成损坏的袭击。"
     },
     {
       "sourceId": "nyt-world",
@@ -3705,25 +3435,6 @@
     },
     {
       "sourceId": "nyt-world",
-      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-      "excerpt": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
-      "publishedAt": "2026-12-04T20:17:51.000Z",
-      "category": "politics",
-      "source": "NYT World"
-    },
-    {
-      "sourceId": "nyt-world",
-      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-      "excerpt": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-      "publishedAt": "2026-12-06T23:09:18.000Z",
-      "category": "politics",
-      "source": "NYT World",
-      "summary": "乌克兰武装部队指挥官德拉帕蒂中将上任后首次记者会上表示，前线已趋于稳定，与俄罗斯谈判「完全没有理由」。"
-    },
-    {
-      "sourceId": "nyt-world",
       "title": "Breaking Ukraine’s Will",
       "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
       "excerpt": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
@@ -3738,8 +3449,7 @@
       "excerpt": "",
       "publishedAt": "2026-12-06T21:53:22.000Z",
       "category": "politics",
-      "source": "NYT World",
-      "summary": "以色列反对派领导人艾森科特虽已宣布组建政府，但在正式就任总理前仍需完成若干程序性步骤。"
+      "source": "NYT World"
     },
     {
       "sourceId": "nyt-world",
@@ -3824,6 +3534,15 @@
     },
     {
       "sourceId": "nyt-world",
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "excerpt": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "publishedAt": "2026-12-04T20:17:51.000Z",
+      "category": "politics",
+      "source": "NYT World"
+    },
+    {
+      "sourceId": "nyt-world",
       "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
       "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
       "excerpt": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
@@ -3866,7 +3585,7 @@
       "publishedAt": "2026-12-06T22:49:07.000Z",
       "category": "politics",
       "source": "NPR World",
-      "summary": "以色列的甘迪·艾森科特告知总统赫尔佐格他已组建执政联盟，准备寻求议会批准，有望成为以色列第15任总理。"
+      "summary": "以色列的甘迪·艾森科特告知总统赫尔佐格，他已组建执政联盟并准备寻求议会批准，有望成为以色列第15任总理。"
     },
     {
       "sourceId": "npr-world",
@@ -3876,7 +3595,7 @@
       "publishedAt": "2026-12-06T22:49:03.000Z",
       "category": "politics",
       "source": "NPR World",
-      "summary": "阿萨德政权倒台两年后，叙利亚地中海沿岸的少数族群仍在悼念暴力中失去的亲人，并质疑新叙利亚是否为他们留有位置。"
+      "summary": "叙利亚阿萨德政权倒台两年后，地中海沿岸的少数族群仍在哀悼在暴力中失去的亲人，并怀疑新叙利亚是否还有他们的位置。"
     },
     {
       "sourceId": "npr-world",
@@ -4222,13 +3941,52 @@
     },
     {
       "sourceId": "aljazeera",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "excerpt": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "美军表示，一架F-16战斗机在霍尔木兹海峡附近被另一架美军飞机击落，原因是「目标识别错误」。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+      "excerpt": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+      "publishedAt": "2026-12-06T23:48:53.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "澳大利亚新南威尔士州卫生部门表示，一名从刚果（金）返回的旅客出现类似埃博拉的「非特异性感染症状」，正在接受检测。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "excerpt": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+      "publishedAt": "2026-12-06T23:36:49.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "美国初步评估认为，一架F-16战斗机在伊朗附近被另一架美军飞机误击落，这一结论支持了伊朗方面的说法。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "excerpt": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+      "publishedAt": "2026-12-06T23:28:36.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "美国总统特朗普在美联储议息会议前呼吁「大幅」降息，称降低借贷成本有利于企业和消费者，尽管存在通胀担忧。"
+    },
+    {
+      "sourceId": "aljazeera",
       "title": "Qatar PM says Middle East security must come from within the region",
       "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
       "excerpt": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
       "publishedAt": "2026-12-06T22:19:56.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "卡塔尔首相谢赫·穆罕默德表示，中东安全必须由地区内部主导；恢复巴勒斯坦人权利是地区稳定及与以色列关系正常化的关键。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4237,8 +3995,7 @@
       "excerpt": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
       "publishedAt": "2026-12-06T22:07:48.000Z",
       "category": "politics",
-      "source": "Al Jazeera",
-      "summary": "卡塔尔首相表示，制止针对巴勒斯坦人的暴力是优先事项，卡塔尔将支持巴勒斯坦人自行选择的治理者。"
+      "source": "Al Jazeera"
     },
     {
       "sourceId": "aljazeera",
@@ -4334,7 +4091,7 @@
       "sourceId": "aljazeera",
       "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
       "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-      "excerpt": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+      "excerpt": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
       "publishedAt": "2026-12-06T19:28:45.000Z",
       "category": "politics",
       "source": "Al Jazeera"
@@ -4408,42 +4165,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
       "excerpt": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
       "publishedAt": "2026-12-06T16:35:09.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "One killed, 28 wounded in Somalia clashes",
-      "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-      "excerpt": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-      "publishedAt": "2026-12-06T16:31:45.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Jerusalem Daily: Eisenkot poised to announce government",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-      "excerpt": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
-      "publishedAt": "2026-12-06T16:06:46.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-      "excerpt": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
-      "publishedAt": "2026-12-06T15:49:09.000Z",
-      "category": "politics",
-      "source": "Al Jazeera"
-    },
-    {
-      "sourceId": "aljazeera",
-      "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-      "excerpt": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
-      "publishedAt": "2026-12-06T15:39:18.000Z",
       "category": "politics",
       "source": "Al Jazeera"
     },
